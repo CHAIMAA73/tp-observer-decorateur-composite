@@ -12,6 +12,7 @@
     <modules>
         <module>observer</module>
         <module>decorateur</module>
+        <module>composite</module>
     </modules>
 
     <properties>
