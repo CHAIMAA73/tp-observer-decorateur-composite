@@ -3,10 +3,6 @@
 **Réalisé par :** Chaimaa Zandar – GLSID3, ENSET Mohammedia
 **Encadrant :** Pr. Mohamed YOUSSFI
 
-**Vidéos de référence :**
-- Observer : [YouTube](https://www.youtube.com/watch?v=1J0szjiMuJQ)
-- Décorateur et Composite : [YouTube](https://www.youtube.com/watch?v=FWFW_40nNmY)
-
 ---
 
 ## 1. Objectif
